@@ -3,4 +3,4 @@ Allow: /
 
 # 네이버(Yeti), 구글, AI 검색(GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot 등) 모두 허용
 
-Sitemap: https://namls1024.github.io/tajo-village/sitemap.xml
+Sitemap: https://koreatajo.co.kr/sitemap.xml

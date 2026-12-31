@@ -35,9 +35,9 @@
 - 문의는 어디로 하나요? 전화 031-935-6275로 연락하시거나 카카오톡 채널 ‘타조마을’에서 채팅으로 문의하실 수 있습니다. 인스타그램 @tajo.gram에서는 요즘 모습을 볼 수 있습니다.
 
 ## 페이지
-- [홈](https://namls1024.github.io/tajo-village/)
-- [즉석라면](https://namls1024.github.io/tajo-village/ramen.html)
-- [아이와 가볼 만한 곳](https://namls1024.github.io/tajo-village/kids.html)
-- [방문 안내](https://namls1024.github.io/tajo-village/visit.html)
+- [홈](https://koreatajo.co.kr/)
+- [즉석라면](https://koreatajo.co.kr/ramen.html)
+- [아이와 가볼 만한 곳](https://koreatajo.co.kr/kids.html)
+- [방문 안내](https://koreatajo.co.kr/visit.html)
 - [네이버 예약](https://booking.naver.com/booking/5/bizes/878233)
 - [카카오톡 문의](https://pf.kakao.com/_HweVK/chat)
