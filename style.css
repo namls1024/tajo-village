@@ -1,3 +1,4 @@
+@font-face{font-family:"Godo";src:url(fonts/godo-b.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Arita Buri";src:url(fonts/arita-buri-500.woff2) format("woff2");font-weight:400 500;font-display:swap}
 @font-face{font-family:"Arita Buri";src:url(fonts/arita-buri-700.woff2) format("woff2");font-weight:600 900;font-display:swap}
 :root{--sky:#2c6a35;--deep:#173d22;--sand:#e6efd9;--yolk:#ffc62e;--red:#c8202f;--ink:#18211a;--mute:#4a5a4b;--paper:#fff}
@@ -61,3 +62,4 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}}
 @media(max-width:860px){.dock{grid-template-columns:repeat(4,minmax(0,1fr))}.dock a{flex-direction:column;gap:2px;font-size:14px;line-height:1.3;min-height:60px}body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}}
 .sms{font-size:clamp(36px,6vw,56px);margin-top:20px;color:var(--yolk)}
 .nb{white-space:nowrap}
+@media(min-width:861px){h1,h2,h3,.big{font-family:"Godo","Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.03em}}
