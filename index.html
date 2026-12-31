@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>파주 타조마을 | 아이와 가볼 만한 동물 먹이주기 체험</title>
 <meta name="description" content="파주 아이와 가볼 만한 곳, 타조마을. 타조·라쿤·미어캣·토끼 먹이주기 체험과 3,500원 즉석라면. 365일 10~18시, 입장료 6,000원, 예약 없이 입장.">
 <link rel="canonical" href="https://namls1024.github.io/tajo-village/">
@@ -62,8 +62,20 @@
    },
    "hasMap": "https://map.naver.com/p/search/%ED%8C%8C%EC%A3%BC%20%ED%83%80%EC%A1%B0%EB%A7%88%EC%9D%84",
    "sameAs": [
-    "https://www.instagram.com/tajo.gram/"
+    "https://www.instagram.com/tajo.gram/",
+    "https://pf.kakao.com/_HweVK"
    ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "url": "https://pf.kakao.com/_HweVK/chat",
+    "availableLanguage": "ko"
+   },
+   "potentialAction": {
+    "@type": "ReserveAction",
+    "name": "네이버 예약",
+    "target": "https://booking.naver.com/booking/5/bizes/878233"
+   },
    "priceRange": "2,000원~6,000원",
    "currenciesAccepted": "KRW",
    "publicAccess": true,
@@ -172,7 +184,7 @@
      "name": "예약해야 하나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "아니요. 예약 없이 오셔서 현장에서 바로 입장하시면 됩니다."
+      "text": "예약 없이 오셔서 현장에서 바로 입장하셔도 됩니다. 미리 예약하고 싶으시면 네이버 예약을 이용하세요."
      }
     },
     {
@@ -215,12 +227,14 @@
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로가기</a>
-<header><a class="logo" href="./">타조마을</a><nav aria-label="주 메뉴"><a href="./#animals">동물</a><a href="ramen.html" class="r">즉석라면</a><a href="visit.html">방문 안내</a></nav></header>
+<header><a class="logo" href="./">타조마을</a><nav aria-label="주 메뉴"><a href="./#animals">동물</a><a href="ramen.html" class="r">즉석라면</a><a href="kids.html">아이랑</a><a href="visit.html">안내</a><a class="btn book" href="https://booking.naver.com/booking/5/bizes/878233">네이버 예약</a></nav></header>
 <main id="main">
 <section class="hero">
 <div><h1>타조 보러 왔다가 라면 먹고 가는 파주 타조마을</h1>
 <p>타조, 라쿤, 미어캣, 토끼에게 인사하고 먹이도 주는 동물 체험 마을입니다. 예약 없이 오셔서 시간 제한 없이 놀다 가세요.</p>
-<div class="btns"><a class="btn" href="https://map.naver.com/p/search/%ED%8C%8C%EC%A3%BC%20%ED%83%80%EC%A1%B0%EB%A7%88%EC%9D%84" rel="noopener">네이버 지도로 길찾기</a><a class="btn line" href="ramen.html">즉석라면 보기</a></div></div>
+<p class="now"><strong id="now">매일 오전 10시~오후 6시</strong> <span>365일 연중무휴</span></p>
+<div class="btns pc"><a class="btn" href="https://booking.naver.com/booking/5/bizes/878233">네이버 예약</a><a class="btn line" href="https://pf.kakao.com/_HweVK/chat">카톡 문의</a><a class="btn line" href="https://map.naver.com/p/search/%ED%8C%8C%EC%A3%BC%20%ED%83%80%EC%A1%B0%EB%A7%88%EC%9D%84">길찾기</a></div>
+<div class="btns mo"><a class="btn" href="ramen.html">즉석라면 보기</a><a class="btn line" href="visit.html">요금·주차 안내</a></div></div>
 <img src="images/hero-800.webp" srcset="images/hero-800.webp 800w, images/hero-1600.webp 1600w" sizes="(max-width:860px) 100vw, 55vw" width="1600" height="2133" alt="맑은 가을날 파주 타조마을 마당에 서 있는 검은 타조와 갈색 타조들" fetchpriority="high">
 </section>
 <dl class="band facts">
@@ -241,17 +255,29 @@
 <div class="animals"><article><img src="images/ostrich-500.webp" srcset="images/ostrich-500.webp 500w, images/ostrich-1000.webp 1000w" sizes="(max-width:860px) 50vw, 290px" width="1000" height="1333" alt="울타리 앞에 목을 길게 세우고 선 검은 타조" loading="lazy"><h3>타조</h3><p>울타리 너머로 고개를 쑥 내미는 타조마을의 주인공. 사막 출신이지만 추위에도 강합니다.</p></article><article><img src="images/raccoon-500.webp" srcset="images/raccoon-500.webp 500w, images/raccoon-1000.webp 1000w" sizes="(max-width:860px) 50vw, 290px" width="1000" height="1333" alt="사료 앞에서 카메라를 바라보는 라쿤" loading="lazy"><h3>라쿤</h3><p>손을 사람처럼 씁니다. 먹을 것이 보이면 표정이 달라져요.</p></article><article><img src="images/meerkat-500.webp" srcset="images/meerkat-500.webp 500w, images/meerkat-1000.webp 1000w" sizes="(max-width:860px) 50vw, 290px" width="1000" height="1778" alt="두 발로 서서 밖을 내다보는 미어캣 두 마리" loading="lazy"><h3>미어캣</h3><p>두 발로 서서 주변을 살피는 마을의 보초입니다.</p></article><article><img src="images/rabbit-500.webp" srcset="images/rabbit-500.webp 500w, images/rabbit-1000.webp 1000w" sizes="(max-width:860px) 50vw, 290px" width="1000" height="1333" alt="카메라 앞으로 다가온 흰 토끼와 친구들" loading="lazy"><h3>토끼</h3><p>발소리가 들리면 귀를 세우고 다가옵니다.</p></article><article><img src="images/goat-500.webp" srcset="images/goat-500.webp 500w, images/goat-1000.webp 1000w" sizes="(max-width:860px) 50vw, 290px" width="1000" height="1333" alt="이마에 흰 점이 있는 검은 아기 염소" loading="lazy"><h3>염소</h3><p>사람이 오면 먼저 달려옵니다. 아기 염소는 더 빨라요.</p></article><article><img src="images/pony-500.webp" srcset="images/pony-500.webp 500w, images/pony-1000.webp 1000w" sizes="(max-width:860px) 50vw, 290px" width="1000" height="1333" alt="금빛 앞머리를 한 갈색 미니말" loading="lazy"><h3>미니말</h3><p>아이 눈높이에서 만나는 작은 말입니다.</p></article><article><img src="images/peacock-500.webp" srcset="images/peacock-500.webp 500w, images/peacock-1000.webp 1000w" sizes="(max-width:860px) 50vw, 290px" width="1000" height="1333" alt="파란 목을 세우고 서 있는 공작새" loading="lazy"><h3>공작새</h3><p>파란 목과 초록빛 깃털이 햇빛을 받으면 반짝입니다.</p></article><article><img src="images/guineapig-500.webp" srcset="images/guineapig-500.webp 500w, images/guineapig-1000.webp 1000w" sizes="(max-width:860px) 50vw, 290px" width="1000" height="1333" alt="건초 그릇에 모여 있는 기니피그들" loading="lazy"><h3>기니피그</h3><p>밥그릇 앞에 다 같이 모이는 작은 친구들입니다.</p></article></div></section>
 <section class="band sand split" id="feeding"><img src="images/feed-500.webp" srcset="images/feed-500.webp 500w, images/feed-1000.webp 1000w" sizes="(max-width:860px) 92vw, 560px" width="1000" height="1333" alt="당근을 먹으러 모인 토끼 두 마리, 파주 타조마을 먹이주기 체험" loading="lazy">
 <div><h2>당근을 내밀면 바로 모입니다</h2><p class="lead">동물 먹이는 2,000원입니다. 먹이를 들고 다가가면 동물 친구들이 먼저 알아보고 다가옵니다. 가져오신 음식 대신 현장에서 안내하는 먹이만, 안내된 동물에게 주세요. 어린아이는 보호자가 꼭 함께해 주세요.</p></div></section>
-<section class="band split" id="about"><div><h2>1976년 목장에서 시작한 마을</h2><p class="lead">젖소를 키우던 남정목장이 1998년부터 타조를 키우며 지금의 타조마을이 되었습니다. 새를 사랑하는 아버지와 포유류를 좋아하는 아들이 함께 돌봅니다.</p>
-<p class="lead">파주출판도시와 롯데프리미엄아울렛 파주점 인근이라 파주 나들이에 함께 넣기 좋고, 운정과 일산에서도 가깝습니다.</p></div>
+<section class="band" id="plan"><h2>누구랑 오세요?</h2><div class="who">
+<a href="kids.html#baby"><h3>아기랑</h3><p>24개월 미만은 입장 무료. 시간 제한이 없어 천천히 봐도 됩니다.</p></a>
+<a href="kids.html#school"><h3>초등학생이랑</h3><p>타조 발가락은 몇 개일까요? 동물 관찰 미션 5가지를 풀어 보세요.</p></a>
+<a href="kids.html#group"><h3>유치원·학교 단체</h3><p>날짜와 인원을 카톡으로 알려 주시면 됩니다.</p></a></div></section>
+<section class="band sand split" id="about"><div><h2>1976년 목장에서 시작한 마을</h2><p class="lead">젖소를 키우던 남정목장이 1998년부터 타조를 키우며 지금의 타조마을이 되었습니다. 새를 사랑하는 아버지와 포유류를 좋아하는 아들이 함께 돌봅니다.</p>
+<p class="lead">파주출판도시와 롯데프리미엄아울렛 파주점 인근이라 파주 나들이에 함께 넣기 좋고, 운정과 일산에서도 가깝습니다. 요즘 모습은 <a href="https://www.instagram.com/tajo.gram/">인스타그램 @tajo.gram</a>에서 볼 수 있어요.</p></div>
 <img src="images/yard-500.webp" srcset="images/yard-500.webp 500w, images/yard-1000.webp 1000w" sizes="(max-width:860px) 92vw, 560px" width="1000" height="1333" alt="파란 하늘 아래 울타리 안에 모여 있는 파주 타조마을 타조들" loading="lazy"></section>
-<section class="band sand"><h2>많이 물어보시는 것</h2><div class="faq"><details open><summary>타조마을 입장료는 얼마인가요?</summary><p>입장료는 1인 6,000원이고 어른과 어린이가 같습니다. 24개월 미만은 무료입니다. 이용시간 제한이 없고 당일 재입장도 됩니다.</p></details><details><summary>운영시간과 쉬는 날은요?</summary><p>매일 오전 10시부터 오후 6시까지, 365일 연중무휴로 운영합니다. 겨울에도, 눈 오는 날에도 문을 엽니다.</p></details><details><summary>예약해야 하나요?</summary><p>아니요. 예약 없이 오셔서 현장에서 바로 입장하시면 됩니다.</p></details><details><summary>어떤 동물을 볼 수 있나요?</summary><p>타조, 라쿤, 미어캣, 토끼, 염소, 미니말, 공작새, 기니피그를 만날 수 있습니다. 동물의 건강 상태와 휴식에 따라 만날 수 있는 친구가 달라질 수 있습니다.</p></details><details><summary>동물 먹이주기 체험은 얼마인가요?</summary><p>동물 먹이는 2,000원입니다. 동물 건강을 위해 가져오신 음식은 주지 마시고, 현장에서 안내하는 먹이를 안내된 동물에게만 주세요.</p></details><details><summary>겨울이나 추운 날에 쉴 곳이 있나요?</summary><p>난방되는 실내 휴게실이 있습니다. 동물 구경은 야외가 많으니 따뜻하게 입고 오세요.</p></details><details><summary>강아지와 같이 들어갈 수 있나요?</summary><p>타조마을 동물들의 안전을 위해 반려동물은 함께 입장할 수 없습니다.</p></details></div><div class="btns"><a class="btn" href="visit.html">방문 안내 모두 보기</a></div></section>
+<section class="band"><h2>많이 물어보시는 것</h2><div class="faq"><details open><summary>타조마을 입장료는 얼마인가요?</summary><p>입장료는 1인 6,000원이고 어른과 어린이가 같습니다. 24개월 미만은 무료입니다. 이용시간 제한이 없고 당일 재입장도 됩니다.</p></details><details><summary>운영시간과 쉬는 날은요?</summary><p>매일 오전 10시부터 오후 6시까지, 365일 연중무휴로 운영합니다. 겨울에도, 눈 오는 날에도 문을 엽니다.</p></details><details><summary>예약해야 하나요?</summary><p>예약 없이 오셔서 현장에서 바로 입장하셔도 됩니다. 미리 예약하고 싶으시면 네이버 예약을 이용하세요.</p></details><details><summary>어떤 동물을 볼 수 있나요?</summary><p>타조, 라쿤, 미어캣, 토끼, 염소, 미니말, 공작새, 기니피그를 만날 수 있습니다. 동물의 건강 상태와 휴식에 따라 만날 수 있는 친구가 달라질 수 있습니다.</p></details><details><summary>동물 먹이주기 체험은 얼마인가요?</summary><p>동물 먹이는 2,000원입니다. 동물 건강을 위해 가져오신 음식은 주지 마시고, 현장에서 안내하는 먹이를 안내된 동물에게만 주세요.</p></details><details><summary>겨울이나 추운 날에 쉴 곳이 있나요?</summary><p>난방되는 실내 휴게실이 있습니다. 동물 구경은 야외가 많으니 따뜻하게 입고 오세요.</p></details><details><summary>강아지와 같이 들어갈 수 있나요?</summary><p>타조마을 동물들의 안전을 위해 반려동물은 함께 입장할 수 없습니다.</p></details></div><div class="btns"><a class="btn" href="visit.html">방문 안내 모두 보기</a></div></section>
 </main>
 <footer class="band">
 <a class="logo" href="./">타조마을</a>
 <address><p>경기도 파주시 교하로 595-36 (지번: 동패동 616-3)</p></address>
 <p>매일 10:00~18:00, 365일 연중무휴. 입장료 6,000원, 24개월 미만 무료.</p>
-<nav aria-label="바깥 링크"><a href="https://map.naver.com/p/search/%ED%8C%8C%EC%A3%BC%20%ED%83%80%EC%A1%B0%EB%A7%88%EC%9D%84" rel="noopener">네이버 지도</a><a href="https://www.instagram.com/tajo.gram/" rel="noopener">인스타그램 @tajo.gram</a></nav>
+<nav aria-label="바깥 링크"><a href="https://booking.naver.com/booking/5/bizes/878233">네이버 예약</a><a href="https://pf.kakao.com/_HweVK/chat">카카오톡 문의</a><a href="https://map.naver.com/p/search/%ED%8C%8C%EC%A3%BC%20%ED%83%80%EC%A1%B0%EB%A7%88%EC%9D%84" rel="noopener">네이버 지도</a><a href="https://www.instagram.com/tajo.gram/" rel="noopener">인스타그램 @tajo.gram</a></nav>
 <p>요금과 운영시간 확인일: <time datetime="2026-12-31">2026년 12월 31일</time></p>
 </footer>
+<nav class="dock" aria-label="빠른 메뉴">
+<a class="n" href="https://booking.naver.com/booking/5/bizes/878233"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v5a2 2 0 0 0 0 4v4H4v-4a2 2 0 0 0 0-4zM14 7v11" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>네이버 예약</a>
+<a class="k" href="https://pf.kakao.com/_HweVK/chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C6.8 4 3 7.200 3 11.100c0 2.600 1.700 4.800 4.300 6L6.500 21l4.200-2.900 1.300.1c5.200 0 9-3.200 9-7.100S17.200 4 12 4z" fill="currentColor"/></svg>카톡 문의</a>
+<a href="https://map.naver.com/p/search/%ED%8C%8C%EC%A3%BC%20%ED%83%80%EC%A1%B0%EB%A7%88%EC%9D%84"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.300 7-11.500A7 7 0 0 0 5 9.500C5 14.700 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.500" r="2.500" fill="currentColor"/></svg>길찾기</a>
+</nav>
+<script>
+{const e=document.getElementById('now');if(e){const h=(new Date().getUTCHours()+9)%24;e.dataset.on=h>=10&&h<18;e.textContent=h<10?'오늘 오전 10시에 문을 엽니다':h<18?'지금 영업 중, 오후 6시까지':'오늘은 마감, 내일 오전 10시에 엽니다'}}
+</script>
 </body>
 </html>
