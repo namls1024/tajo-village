@@ -139,7 +139,7 @@
      "name": "즉석라면",
      "price": "3500",
      "priceCurrency": "KRW",
-     "description": "대파·청양고추·콩나물 토핑 무료"
+     "description": "라면 20가지 중 선택, 대파·청양고추·콩나물 토핑 무료"
     }
    ]
   },
@@ -264,6 +264,10 @@
 </nav>
 <script>
 {const e=document.getElementById('now');if(e){const h=(new Date().getUTCHours()+9)%24;e.dataset.on=h>=10&&h<18;e.textContent=h<10?'오늘 오전 10시에 문을 엽니다':h<18?'지금 영업 중, 오후 6시까지':'오늘은 마감, 내일 오전 10시에 엽니다'}}
+document.querySelectorAll('.mv').forEach(m=>{const v=m.querySelector('video'),b=m.querySelector('button');let want=!matchMedia('(prefers-reduced-motion:reduce)').matches&&!(navigator.connection&&navigator.connection.saveData),see=false;
+const go=()=>{if(want&&see){if(!v.src)v.src=v.dataset.src;v.muted=true;v.play().catch(()=>{want=false;ui()})}else v.pause();ui()},ui=()=>{b.hidden=false;b.classList.toggle('pause',want);b.setAttribute('aria-label',want?'라면 영상 멈춤':'라면 영상 재생')};
+v.addEventListener('playing',()=>v.classList.add('on'));b.onclick=()=>{want=!want;see=true;go()};ui();
+if('IntersectionObserver'in window)new IntersectionObserver(l=>{see=l[l.length-1].isIntersecting;go()},{rootMargin:'150px'}).observe(m)});
 </script>
 </body>
 </html>
