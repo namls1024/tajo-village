@@ -64,3 +64,6 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}}
 .split img[src*="lounge"]{aspect-ratio:4/3;object-position:50% 50%}.split img[src*="winter"]{aspect-ratio:4/5;object-position:50% 70%}
 @media(max-width:480px){header nav a.an{display:none}}
 .sand .who>*{background:#fff}
+header nav a.ig{display:inline-flex;align-items:center;gap:6px;min-height:42px;margin-left:6px;padding:6px 14px;border:2px solid currentColor;border-radius:10px;color:var(--sky)}.ig svg{width:20px;height:20px;flex:none}
+@media(max-width:860px){header nav a.ig{border:0;margin:0;padding:10px 6px}.ig span{display:none}.ig svg{width:24px;height:24px}}
+@media(max-width:400px){header nav{gap:0}header nav a{padding-inline:5px}}
