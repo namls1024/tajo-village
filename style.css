@@ -81,3 +81,9 @@ header nav a.ig{display:inline-flex;align-items:center;gap:6px;min-height:42px;m
 @media(max-width:1000px){header nav a.ig{border:0;margin:0;padding:10px 6px}.ig span{display:none}.ig svg{width:24px;height:24px}}
 @media(max-width:400px){header{gap:0;padding-inline:12px}header nav a,header nav a.ig{padding-inline:4px}.logo{font-size:20px}.ig svg{width:22px;height:22px}}
 @media(max-width:345px){header nav a{font-size:13px}header nav a,header nav a.ig{padding-inline:3px}.logo{font-size:18px}}
+header nav a.book,header nav a.book:hover{background:#03c75a;color:#fff;display:inline-flex;align-items:center;gap:8px}.book svg{width:15px;height:15px;flex:none}
+header nav a.ig{--b:linear-gradient(45deg,#f9a13a 0%,#f0433f 30%,#d62976 55%,#962fbf 80%,#4f5bd5 100%);background:var(--b);color:#fff;border:0;padding:8px 16px}header nav a.ig.yt{--b:#f00}header nav a.ig:hover,header nav a.book:hover{filter:brightness(.92)}
+@media(max-width:860px){header nav a.book{display:none}}
+@media(max-width:1000px){header nav a.ig{background:none;padding:10px 5px}.ig svg{width:30px;height:30px;padding:5px;border-radius:8px;background:var(--b)}}
+@media(max-width:400px){header nav a.ig{padding-inline:3px}.ig svg{width:28px;height:28px}}
+@media(max-width:345px){.ig svg{width:25px;height:25px;padding:4px}}
